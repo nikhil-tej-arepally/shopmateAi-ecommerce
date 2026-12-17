@@ -1,0 +1,6 @@
+langchain
+langchain-google-genai
+fastapi
+uvicorn
+httpx
+python-dotenv
